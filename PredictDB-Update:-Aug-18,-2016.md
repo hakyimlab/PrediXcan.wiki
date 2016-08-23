@@ -4,6 +4,8 @@ With the GTEx consortium’s release of a patch to its version 6 data, we are pl
 
 We have also filtered the results to only include linear models which are significant at a FDR of less than 5%, whereas previously we included all gene models regardless of strength of the model in training. Consequently, there are fewer genes for which the models will predict expression, and the proportion of genes which were filtered out of the model is mainly determined by the number of samples in the data.  For example, in Brain Anterior Cingulate Cortex where n_samples = 72, we have approximately 70% fewer gene models than the previous release.  Tissues with a larger sample size retain a larger proportion of models.  For example, in Lung, where n_samples = 278, we have about 37% fewer gene models.
 
+To see summary statistics of the data used to train these models, visit http://www.gtexportal.org/home/tissueSummaryPage.
+
 ### New Tissue Models
 
 In addition to the 40 tissue models we are updating, we are also releasing 4 new tissue models for Prostate, Uterus, Vagina, and Adipose – Visceral (Omentum).
