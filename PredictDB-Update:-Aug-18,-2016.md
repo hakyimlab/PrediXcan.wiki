@@ -42,5 +42,5 @@ We have modified the schema to sqlite databases to include more information abou
 
 ### Getting the New Models
 
-Visit [predictdb.hakyimlab.org](https://predictdb.hakyimlab.org) to download the new models.  There you can search by tissue to find the database you would like to use in your analysis. We hope these updates will prove beneficial to your research!
+Visit [predictdb.hakyimlab.org](http://predictdb.hakyimlab.org) to download the new models.  There you can search by tissue to find the database you would like to use in your analysis. We hope these updates will prove beneficial to your research!
 
