@@ -37,8 +37,8 @@ We have modified the schema to sqlite databases to include more information abou
     - *rsid* – The rsid number for the snp from dbSNP build 142
     - *gene* – The ensembl ID of the gene for which the snp weight is predicting expression
     - *weight* – The weight value for the snp in the model
-    - *ref_allele* – The reference allele of the snp
-    - *eff_allele* – The effect allele of the snp
+    - *ref_allele* – The other (non-effect, non-dosage) allele of the snp
+    - *eff_allele* – The effect (dosage) allele of the snp
 
 - **sample_info** – Has only one column (n.samples) and one value, which is the number of samples used to train the model.
 
