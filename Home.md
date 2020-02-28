@@ -1,4 +1,11 @@
-Welcome to the PrediXcan wiki!
+# Deprecation notice
+
+This repository contains the original reference implementation of 
+the [PrediXcan](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4552594/) method.
+It is now considered deprecated and exists only for reference purposes.
+
+Active development is now conducted at the [MetaXcan](https://github.com/hakyimlab/MetaXcan) repository.
+
 
 # News
 
